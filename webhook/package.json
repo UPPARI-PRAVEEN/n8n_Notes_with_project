@@ -1,0 +1,12 @@
+{
+  "name": "n8n-webhook-api",
+  "version": "1.0.0",
+  "description": "Express API that forwards submissions to an n8n webhook",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
