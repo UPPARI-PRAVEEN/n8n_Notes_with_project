@@ -20,3 +20,9 @@ npm start
 
 The API listens at `http://localhost:3000`. Requests must include `name` and
 `email`; `phone` and `message` are optional.
+
+
+
+
+Workflows can be created in n8n to handle the incoming data. For example, you could create a workflow that sends an email notification or stores the data in a database.
+![alt text](image.png)
