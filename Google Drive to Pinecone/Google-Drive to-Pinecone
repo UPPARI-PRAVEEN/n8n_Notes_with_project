@@ -1,0 +1,80 @@
+# Google Drive to Pinecone – n8n Document Ingestion Workflow
+
+## Overview
+
+This project implements an automated document ingestion pipeline using **n8n, Google Drive, Google Embeddings, and Pinecone Vector Database**.
+
+Whenever a new document is created in Google Drive, the workflow automatically downloads the file, extracts its content, splits the text into smaller chunks, generates vector embeddings, and stores the resulting vectors in Pinecone.
+
+This workflow provides the foundation for building Retrieval-Augmented Generation (RAG) applications, AI chatbots, and intelligent document search systems.
+
+## Architecture
+
+Google Drive Trigger → Download File → Default Data Loader → Text Splitter → Google Embeddings → Pinecone Vector Store
+
+## Technologies Used
+
+- **n8n:** Workflow automation and orchestration.
+- **Google Drive:** Document storage and file monitoring.
+- **Google Embeddings:** Converts text into vector representations.
+- **Pinecone:** Vector database for storing and retrieving embeddings.
+- **Default Data Loader:** Extracts document content.
+- **Text Splitter:** Divides documents into smaller text chunks.
+
+## Workflow Explanation
+
+### 1. Google Drive Trigger
+Monitors Google Drive for newly created files and initiates the workflow when a new file is detected.
+
+### 2. Download File
+Downloads the newly created document from Google Drive for further processing.
+
+### 3. Default Data Loader
+Extracts the textual content from the downloaded document and prepares it for processing.
+
+### 4. Text Splitter
+Splits the extracted document content into smaller chunks to improve embedding generation and information retrieval.
+
+### 5. Google Embeddings
+Generates vector embeddings from the document chunks. These embeddings represent the semantic meaning of the text.
+
+### 6. Pinecone Vector Store
+Stores the generated embeddings and their associated document content in Pinecone, enabling semantic similarity search.
+
+## Execution Result
+
+In the displayed workflow execution, 54 items were processed and sent to the Pinecone Vector Store.
+
+## Use Cases
+
+- AI-powered document search
+- RAG-based chatbots
+- Internal knowledge management systems
+- HR policy assistants
+- Customer support knowledge bases
+- Intelligent PDF and document question-answering systems
+
+## Prerequisites
+
+- An n8n instance
+- Google Drive account and credentials
+- Google Embeddings API credentials
+- Pinecone account and configured vector index
+
+## Future Enhancements
+
+- Add a document deletion and synchronization workflow.
+- Build a retrieval pipeline to search relevant document chunks.
+- Connect an LLM to generate answers using retrieved context.
+- Integrate a chat interface for document-based question answering.
+- Add metadata filtering and document-level access control.
+
+## Project Goal
+
+To automate document ingestion and vector storage, creating a reusable foundation for scalable RAG-based AI applications.
+
+---
+
+**Built with n8n, Google Drive, Google Embeddings, and Pinecone.**
+
+![alt text](image.png)
